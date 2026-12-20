@@ -7,7 +7,7 @@ Bot Aiogram 3 avec paiements Telegram Stars et Crypto Pay (USDT), base Supabase 
     pip install -r requirements.txt
     cp .env.example .env   # puis remplir les valeurs
     pytest
-    python -m bot.main
+    python main.py
 
 ## Déploiement Railway
 1. Pousser le dépôt sur GitHub (dépôt privé).

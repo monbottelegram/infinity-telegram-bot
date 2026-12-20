@@ -11,7 +11,7 @@
 - Paiements : Telegram Stars (XTR) et Crypto Pay (USDT), webhook signé, anti-doublon.
 
 ## Points bloquants avant production
-1. **Vues publicitaires** : `fetch_views` (bot/ads_worker.py) renvoie toujours None. Aucune publicité n'est rémunérée tant que ce n'est pas branché. Source possible : statistiques du canal via un compte administrateur (API complète de Telegram), à vérifier.
+1. **Vues publicitaires** : `fetch_views` (ads_worker.py) renvoie toujours None. Aucune publicité n'est rémunérée tant que ce n'est pas branché. Source possible : statistiques du canal via un compte administrateur (API complète de Telegram), à vérifier.
 2. **Tests non exécutés** : `pytest` doit être lancé en local ou sur Railway. Le code compile, mais n'a jamais été exécuté contre Telegram, Supabase ou Crypto Pay.
 3. **Base existante** : si la table `infinity_channel_ads` (bloc 5) existe déjà, la supprimer à la main.
 4. **Écarts économiques** : 1 PRO sur les abonnés et 2 PRO sur les bots, financés par la plateforme.
@@ -19,5 +19,5 @@
 ## Mise en route
 1. Copier `.env.example` en `.env` (ou variables Railway) et remplir les valeurs.
 2. `pip install -r requirements.txt` puis `pytest`.
-3. `python -m bot.main` en local, avec `CRYPTOPAY_TESTNET=true`.
+3. `python main.py` en local, avec `CRYPTOPAY_TESTNET=true`.
 4. Déployer sur Railway, puis configurer le webhook Crypto Pay.
