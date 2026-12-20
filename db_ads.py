@@ -1,4 +1,5 @@
 """Publicités créées par l'administrateur (bloc 7) : requêtes SQL et rémunération des vues."""
+from __future__ import annotations
 import ledger
 from monet import payable_pro
 
