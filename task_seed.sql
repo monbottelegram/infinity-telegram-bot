@@ -1,4 +1,0 @@
--- Exemple de mission d'abonnement. Le bot doit être administrateur du canal pour vérifier.
--- Remplace les valeurs. L'ajout de missions sera fait dans l'administration (bloc 6).
--- INSERT INTO infinity_tasks (kind, title, target_url, chat_ref, reward_pro)
--- VALUES ('subscribe', 'Rejoindre le canal officiel', 'https://t.me/mon_canal', '@mon_canal', 3);
