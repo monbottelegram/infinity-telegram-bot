@@ -28,7 +28,7 @@ from bot.middlewares import SuspensionMiddleware
 from bot.handlers_campaigns import build_campaign_router
 from bot.payments import cryptopay, stars
 from bot.payments.stars import router as stars_router
-from config import load_settings
+from bot.config import load_settings
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("infinity")
